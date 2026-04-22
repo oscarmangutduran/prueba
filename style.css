@@ -1,0 +1,30 @@
+/* Reset básico para centrar todo */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 2rem;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #333;
+    font-size: 3rem;
+    margin: 0;
+}
+
+.nombre {
+    color: #007bff;
+    font-weight: bold;
+    text-transform: capitalize;
+}
